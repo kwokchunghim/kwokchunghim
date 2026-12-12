@@ -1,94 +1,90 @@
-# 👋 Tony C.H. Kwok
+👋 Tony C.H. Kwok
 
-**Machine Learning Engineer at Spotify**
+Machine Learning Engineer at Spotify
+
 📍 London, United Kingdom
 
-I work on machine learning systems for personalization, customer understanding, experimentation, retention, and growth.
+Applied Machine Learning Engineer focused on large-scale production ML systems, distributed inference efficiency, low-latency serving, and turning predictive and causal models into measurable commercial impact.
 
-My interests include causal machine learning, decision-making under uncertainty, constrained optimization, and building systems that turn predictions into better business decisions.
+Currently building distributed forecasting and decision systems across billions of users—with a strong interest in ML infrastructure, GPU/LLM serving, and high-throughput compute optimization.
 
----
+💼 Experience
 
-## 💼 Experience
+🎧 Spotify — Machine Learning Engineer
 
-### 🎧 Spotify — Machine Learning Engineer
+Nov 2025 – Present | London, UK
 
-**Nov 2025 – Present | London, UK**
+Own subscription-state forecasting (LTV modeling across 3.5B+ users), leading the migration from Kubeflow to Ray—cutting operating costs by 9x (~$315k/yr) and accelerating training 4x with higher AUC.
 
-Building machine learning systems to personalize subscription grace periods, improving retention and net revenue.
+Re-architected distributed Ray inference pipelines by resolving actor scheduling, I/O starvation, and shard-skew bottlenecks—lifting CPU utilization from 20% to 85% and cutting runtime from 7.5 hours to 2 hours.
 
-**Areas:** Retention · Customer Understanding · Subscriptions
+Shipped production payment-recovery ML systems projected to save ~$178k/yr, and currently leading v2 using causal machine learning.
 
----
+Areas: Distributed ML · Ray · Inference Optimization · Causal ML · Retention & LTV
 
-### 🚆 Trainline — Machine Learning Engineer
+🚆 Trainline — Machine Learning Engineer
 
-**Jun 2024 – Nov 2025 | London, UK**
+Jun 2024 – Nov 2025 | London, UK
 
-Worked on customer lifetime value modelling and profitable growth initiatives, including predictive modelling and contextual bandits for conversion optimization.
+Built Trainline's first production contextual-bandit system personalizing up to 1M+ in-app promotions per day, owning the full lifecycle from counterfactual evaluation to online serving.
 
-**Areas:** Growth Systems · Personalization · Customer LTV
+Engineered a Redis-backed Python inference service that reduced end-to-end serving latency by 80%, alongside customer LTV and conversion optimization models.
 
----
+Areas: Low-Latency Serving · Contextual Bandits · Personalization · Customer LTV
 
-### 🏢 Guidehouse — Machine Learning Engineer (Consultant)
+🏢 Guidehouse — Machine Learning Engineer (Consultant)
 
-**Aug 2023 – May 2024 | London, UK**
+Aug 2023 – May 2024 | London, UK
 
-Built machine learning solutions for gas distribution network digital twins.
+Delivered an Ofgem-funded gas-distribution network digital twin on noisy industrial telemetry, partnering directly with external engineering teams from scoping through production deployment.
 
-**Areas:** Property Graphs · Digital Twins
+Areas: Client-Facing ML Delivery · Digital Twins · Property Graphs
 
----
+🏥 University of Hong Kong — Research Assistant (Medical AI)
 
-### 🏥 University of Hong Kong — Research Assistant (Medical AI)
+Aug 2021 – May 2022 | Hong Kong
 
-**Aug 2021 – May 2022 | Hong Kong**
+Applied deep learning and computer vision architectures to orthopaedic medical imaging.
 
-Applied deep learning and computer vision techniques to orthopaedic medical imaging.
+Areas: Medical Imaging · Deep Learning · Computer Vision
 
-**Areas:** Medical Imaging · Deep Learning
+🧪 Selected Projects
 
----
+⚡ Serverless LLM Inference & Cold-Start Benchmarking (In Progress)
 
-## 🧪 Selected Project
+Benchmarking GPU memory snapshots, container cold-start latency, and concurrent batching behavior for open-weight LLMs (vLLM) on serverless GPU compute.
 
-### 🩻 GIT-ARRG-X (X-Raydar)
+🩻 GIT-ARRG-X (X-Raydar)
 
-Developed a vision-language model for automated chest X-ray report generation as part of **X-Raydar**, an NHS-backed research initiative led by Prof. Giovanni Montana.
+Developed a vision-language model for automated chest X-ray report generation as part of X-Raydar, an NHS-backed research initiative led by Prof. Giovanni Montana.
 
-Built on **Generative Image Transformers (GIT)**, the system improved the clinical quality and coherence of AI-generated radiology reports.
+Built on Generative Image Transformers (GIT), improving the clinical quality and coherence of AI-generated radiology reports.
 
----
+🎯 Areas of Focus
 
-## 🎯 Areas of Interest
+Distributed ML & Compute Efficiency (Ray, Serverless GPU)
 
-* Personalization
-* Growth Systems
-* Experimentation
-* Decision Intelligence
-* Causal Machine Learning
-* Machine Learning Infrastructure
+Low-Latency Model Serving & LLM Inference Optimization
 
----
+Causal Machine Learning & Decision-Making Under Uncertainty
 
-## 🎓 Education
+Personalization, Experimentation & Growth Systems
 
-### University of Warwick
+🎓 Education
 
-**MSc Statistics (Distinction)**
+University of Warwick
 
-* Winton Dissertation Prize Winner
+MSc Statistics (Distinction)
 
-### Chinese University of Hong Kong
+Winton Dissertation Prize Winner
 
-**BSc Mathematics (Honours)**
+Chinese University of Hong Kong
 
-* Enrichment Mathematics Scholarship
+BSc Mathematics (Honours)
 
----
+Enrichment Mathematics Scholarship
 
-## 📫 Connect
+📫 Connect
 
 🌐 Website: https://tonykwokch.com
 
