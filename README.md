@@ -1,93 +1,85 @@
-👋 Tony C.H. Kwok
+# 👋 Tony C.H. Kwok
 
-Machine Learning Engineer at Spotify
-
+**Machine Learning Engineer at Spotify**  
 📍 London, United Kingdom
 
-Applied Machine Learning Engineer focused on large-scale production ML systems, distributed inference efficiency, low-latency serving, and turning predictive and causal models into measurable commercial impact.
+Applied ML engineer focused on the systems, efficiency, and commercial-impact layer behind production models—spanning distributed training and inference, low-latency serving, causal ML, and experimentation.
 
-Currently building distributed forecasting and decision systems across billions of users—with a strong interest in ML infrastructure, GPU/LLM serving, and high-throughput compute optimization.
+---
 
-💼 Experience
+## 💼 Experience
 
-🎧 Spotify — Machine Learning Engineer
+### 🎧 Spotify — Machine Learning Engineer
+**Nov 2025 – Present | London, UK**
 
-Nov 2025 – Present | London, UK
+- Own production subscription-state forecasting (LTV across 3.5B+ users) and payment-recovery ML systems.
+- Led the migration from Kubeflow to Ray—cutting projected operating costs by ~9x, accelerating training ~4x, and re-architecting distributed inference to lift CPU utilization from 20% to 85% (7.5h → 2h runtime).
+- Shipped a subscription grace-period optimization model (~$178k projected annual savings with retention uplift) and leading v2 using causal ML.
 
-Own subscription-state forecasting (LTV modeling across 3.5B+ users), leading the migration from Kubeflow to Ray—cutting operating costs by 9x (~$315k/yr) and accelerating training 4x with higher AUC.
+**Areas:** Distributed ML · Inference Optimization · Causal ML · Subscriptions
 
-Re-architected distributed Ray inference pipelines by resolving actor scheduling, I/O starvation, and shard-skew bottlenecks—lifting CPU utilization from 20% to 85% and cutting runtime from 7.5 hours to 2 hours.
+---
 
-Shipped production payment-recovery ML systems projected to save ~$178k/yr, and currently leading v2 using causal machine learning.
+### 🚆 Trainline — Machine Learning Engineer
+**Jun 2024 – Nov 2025 | London, UK**
 
-Areas: Distributed ML · Ray · Inference Optimization · Causal ML · Retention & LTV
+- Built and deployed Trainline's first contextual-bandit system personalising up to 1M in-app promotions per day—owning counterfactual policy evaluation, online experimentation, serving, and monitoring.
+- Engineered a Redis-backed Python inference service that cut end-to-end model serving latency by 80%.
 
-🚆 Trainline — Machine Learning Engineer
+**Areas:** Low-Latency Serving · Contextual Bandits · Experimentation · Growth Systems
 
-Jun 2024 – Nov 2025 | London, UK
+---
 
-Built Trainline's first production contextual-bandit system personalizing up to 1M+ in-app promotions per day, owning the full lifecycle from counterfactual evaluation to online serving.
+### 🏢 Guidehouse — Machine Learning Engineer (Consultant)
+**Aug 2023 – May 2024 | London, UK**
 
-Engineered a Redis-backed Python inference service that reduced end-to-end serving latency by 80%, alongside customer LTV and conversion optimization models.
+- Co-led technical delivery of an Ofgem-funded graph-based digital twin and synthetic leak-generation pipeline on noisy telemetry for a major UK gas distribution network.
 
-Areas: Low-Latency Serving · Contextual Bandits · Personalization · Customer LTV
+**Areas:** Client-Facing ML Delivery · Property Graphs · Digital Twins
 
-🏢 Guidehouse — Machine Learning Engineer (Consultant)
+---
 
-Aug 2023 – May 2024 | London, UK
+### 🏥 University of Hong Kong — Research Assistant (Medical AI)
+**Aug 2021 – May 2022 | Hong Kong**
 
-Delivered an Ofgem-funded gas-distribution network digital twin on noisy industrial telemetry, partnering directly with external engineering teams from scoping through production deployment.
+- Developed CNN-based computer vision models for automated orthopaedic fracture classification in medical imaging.
 
-Areas: Client-Facing ML Delivery · Digital Twins · Property Graphs
+**Areas:** Medical Imaging · Computer Vision
 
-🏥 University of Hong Kong — Research Assistant (Medical AI)
+---
 
-Aug 2021 – May 2022 | Hong Kong
+## 🧪 Selected Projects
 
-Applied deep learning and computer vision architectures to orthopaedic medical imaging.
+### ⚡ Serverless LLM Inference & GPU Snapshot Benchmarking
+Benchmarking cold-start latency, GPU memory snapshots, KV-cache behavior, and vLLM batching dynamics under bursty workloads on Modal.
 
-Areas: Medical Imaging · Deep Learning · Computer Vision
+### 🩻 GIT-ARRG-X (X-Raydar)
+Trained and fine-tuned a vision-language model on **Generative Image Transformers (GIT)** across 8× NVIDIA V100 GPUs for automated chest X-ray report generation as part of **X-Raydar**, an NHS-backed research initiative led by Prof. Giovanni Montana.
 
-🧪 Selected Projects
+---
 
-⚡ Serverless LLM Inference & Cold-Start Benchmarking (In Progress)
+## 🎯 Areas of Interest
+- Distributed ML & Compute Efficiency
+- Low-Latency Inference & GPU Serving
+- Causal Machine Learning
+- Decision Intelligence & Contextual Bandits
+- Experimentation & Growth Systems
 
-Benchmarking GPU memory snapshots, container cold-start latency, and concurrent batching behavior for open-weight LLMs (vLLM) on serverless GPU compute.
+---
 
-🩻 GIT-ARRG-X (X-Raydar)
+## 🎓 Education
 
-Developed a vision-language model for automated chest X-ray report generation as part of X-Raydar, an NHS-backed research initiative led by Prof. Giovanni Montana.
+### University of Warwick
+**MSc Statistics (Distinction)**
+- Winton Dissertation Prize Winner
 
-Built on Generative Image Transformers (GIT), improving the clinical quality and coherence of AI-generated radiology reports.
+### The Chinese University of Hong Kong
+**BSc Mathematics (Honours)**
+- Enrichment Mathematics Scholarship
 
-🎯 Areas of Focus
+---
 
-Distributed ML & Compute Efficiency (Ray, Serverless GPU)
-
-Low-Latency Model Serving & LLM Inference Optimization
-
-Causal Machine Learning & Decision-Making Under Uncertainty
-
-Personalization, Experimentation & Growth Systems
-
-🎓 Education
-
-University of Warwick
-
-MSc Statistics (Distinction)
-
-Winton Dissertation Prize Winner
-
-Chinese University of Hong Kong
-
-BSc Mathematics (Honours)
-
-Enrichment Mathematics Scholarship
-
-📫 Connect
-
-🌐 Website: https://tonykwokch.com
-
-💼 LinkedIn: https://linkedin.com/in/tonykwokch
-
-💻 GitHub: https://github.com/kwokchunghim
+## 📫 Connect
+- 🌐 Website: https://tonykwokch.com
+- 💼 LinkedIn: https://linkedin.com/in/tonykwokch
+- 💻 GitHub: https://github.com/kwokchunghim
